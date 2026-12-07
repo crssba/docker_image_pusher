@@ -1,1 +1,1 @@
-bluenviron/mediamtx:latest
+yihong0618/xiaogpt:latest
