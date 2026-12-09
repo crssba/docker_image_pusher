@@ -1,1 +1,1 @@
-yihong0618/xiaogpt:latest
+ghcr.io/github/github-mcp-server:latest
