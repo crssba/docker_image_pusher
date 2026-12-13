@@ -1,1 +1,1 @@
-bluenviron/mediamtx:latest
+manlongdan/amilys_embyserver:latest
