@@ -1,1 +1,1 @@
-  ghcr.io/elvin-li/xiaomihub:latest
+gotify/server:latest
