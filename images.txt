@@ -1,1 +1,1 @@
-ghcr.io/dayuanjiang/next-ai-draw-io:latest
+eduard256/strix:latest
