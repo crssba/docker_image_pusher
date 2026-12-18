@@ -1,1 +1,1 @@
-akimio/mediawarp:0.2.5
+akimio/mediawarp:latest
