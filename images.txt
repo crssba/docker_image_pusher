@@ -1,1 +1,1 @@
-eduard256/strix:latest
+akimio/mediawarp:0.2.5
