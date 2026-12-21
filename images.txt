@@ -1,1 +1,2 @@
-akimio/mediawarp:latest
+
+develop767/migu_video:latest
