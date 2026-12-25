@@ -1,1 +1,2 @@
-manlongdan/amilys_embyserver:latest
+akiralereal/iptv:latest
+develop767/migu_video
