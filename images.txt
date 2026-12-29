@@ -1,2 +1,1 @@
-akiralereal/iptv:latest
-develop767/migu_video
+lscr.io/linuxserver/chromium:latest
